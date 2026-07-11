@@ -1,0 +1,52 @@
+[
+  {
+    "title": "How to reset your password",
+    "category": "Login",
+    "content": "Go to the login page and click 'Forgot password'. Enter your registered email address. You will receive a reset link valid for 30 minutes. If you do not receive the email, check your spam folder or request a new link after 5 minutes."
+  },
+  {
+    "title": "Refund policy overview",
+    "category": "Refund",
+    "content": "Refunds are processed within 5-7 business days to the original payment method. Orders can be refunded within 30 days of purchase if the product is unused. Subscription refunds are prorated based on unused days remaining in the billing cycle."
+  },
+  {
+    "title": "Understanding your invoice",
+    "category": "Billing",
+    "content": "Your monthly invoice includes the base subscription fee, any add-ons, applicable taxes, and prorated charges for mid-cycle upgrades. Invoices are generated on the billing date and emailed automatically. You can download past invoices from Account > Billing History."
+  },
+  {
+    "title": "Tracking your shipment",
+    "category": "Shipping",
+    "content": "Once your order ships, you will receive a tracking number via email. Standard delivery takes 3-5 business days domestically and 7-14 days internationally. Delays may occur due to customs or weather. Contact support if tracking has not updated in 5 days."
+  },
+  {
+    "title": "Upgrading or downgrading your subscription",
+    "category": "Subscription",
+    "content": "You can change your subscription plan anytime from Account > Subscription > Change Plan. Upgrades take effect immediately with prorated billing. Downgrades take effect at the start of the next billing cycle."
+  },
+  {
+    "title": "Common login errors and fixes",
+    "category": "Login",
+    "content": "If you see 'Invalid credentials', double-check for typos and caps lock. 'Account locked' appears after 5 failed attempts; wait 15 minutes or reset your password. Clearing browser cache resolves most persistent session errors."
+  },
+  {
+    "title": "Troubleshooting app crashes",
+    "category": "Technical",
+    "content": "First, update the app to the latest version. Restart your device. If the crash persists, clear the app cache from Settings > Apps > Storage. Persistent crashes should be reported with your device model and OS version for engineering review."
+  },
+  {
+    "title": "Managing your account details",
+    "category": "Account",
+    "content": "Update your name, email, or phone number from Account > Profile Settings. Changing your registered email requires verification via a confirmation link sent to the new address. Two-factor authentication can be enabled from the Security tab."
+  },
+  {
+    "title": "Filing a formal complaint",
+    "category": "Complaint",
+    "content": "Formal complaints are reviewed by our Customer Success team within 48 hours. Please include your ticket ID, order/account details, and a clear description of the issue. You will receive a written resolution summary via email."
+  },
+  {
+    "title": "General product information",
+    "category": "General Inquiry",
+    "content": "Our platform offers subscription-based access to premium features including analytics, integrations, and priority support. Free trials last 14 days. Contact sales for enterprise pricing and custom onboarding."
+  }
+]

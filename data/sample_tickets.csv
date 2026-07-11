@@ -1,0 +1,9 @@
+customer_id,subject,message
+CUST-1001,Cannot log into my account,"I have tried resetting my password three times and I still cannot log in. This is extremely frustrating, I need access today for an important meeting."
+CUST-2001,Question about my last invoice,"Hi, I noticed an extra charge on my invoice this month that I don't recognize. Can you explain what it is for?"
+CUST-2002,Order has not arrived,"My order was supposed to arrive 10 days ago and the tracking hasn't updated in a week. Where is my package?"
+CUST-1002,Requesting refund for duplicate charge,"I was charged twice for the same subscription this month. Please refund the duplicate charge immediately, this is unacceptable."
+CUST-2001,App keeps crashing,"The mobile app crashes every time I try to open the reports section. I've already reinstalled it twice."
+CUST-2002,How do I upgrade my plan,"I'd like to move from the Basic plan to the Pro plan. What are the steps and will I be charged immediately?"
+CUST-1001,Terrible experience with support,"I have contacted support three times this week about the same billing issue and nobody has resolved it. I am very angry and considering cancelling my subscription."
+CUST-2001,General question about features,"Does your platform support integration with Google Sheets? Just exploring options before I commit to a plan."
